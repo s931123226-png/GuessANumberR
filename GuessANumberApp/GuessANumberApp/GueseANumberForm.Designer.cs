@@ -1,6 +1,6 @@
 ﻿namespace GuessANumberApp
 {
-    partial class Form1
+    partial class GueseANumberForm
     {
         /// <summary>
         /// Required designer variable.
